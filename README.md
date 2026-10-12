@@ -6,7 +6,23 @@ Repository: `Faka-iAction/docs-public` (FAKA iAction platform, Documentation com
 
 ## Status
 
-Scaffold only. Nothing is implemented yet.
+Documentation only. Nothing is implemented yet. See [ROADMAP.md](ROADMAP.md) for what is in progress.
+
+## Contents
+
+Start at the top if you are new to the project.
+
+| File | What it covers |
+|---|---|
+| [WHAT_IS_FAKA_IACTION.md](WHAT_IS_FAKA_IACTION.md) | A plain-language explanation: the scan → interact → pay → outcome flow, with two worked examples. |
+| [MVP1_SCOPE.md](MVP1_SCOPE.md) | What is in the first release and what is not. |
+| [ROADMAP.md](ROADMAP.md) | The milestones M0 to M8 and the status of each. |
+| [GLOSSARY.md](GLOSSARY.md) | The project's vocabulary. |
+
+Related repositories:
+
+- [architecture-public](https://github.com/Faka-iAction/architecture-public) — the architecture overview and design decisions, for engineers.
+- [contracts-public](https://github.com/Faka-iAction/contracts-public) — the contract-first approach. The contracts themselves are planned for roadmap milestone M1.
 
 ## Visibility
 
