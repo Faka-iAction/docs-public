@@ -4,7 +4,7 @@
 
 ## In one paragraph
 
-FAKA iAction is a planned platform that lets an audience interact with a creator by scanning a QR code or opening a link. A **creator** is anyone with an audience: a DJ, a musician, a radio presenter, a podcaster. The creator decides what the audience can do, such as request a song, vote, or send a tip. An audience member scans, picks what they want, pays if there is a price, and the creator sees it and responds. The audience member does not need to install an app or create an account.
+FAKA iAction is a platform, being built, that lets an audience interact with a creator by scanning a QR code or opening a link. A **creator** is anyone with an audience: a DJ, a musician, a radio presenter, a podcaster. The creator decides what the audience can do, such as request a song, vote, or send a tip. An audience member scans, picks what they want, pays if there is a price, and the creator sees it and responds. The audience member does not need to install an app or create an account.
 
 ## The names
 

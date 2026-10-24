@@ -6,7 +6,7 @@ Repository: `Faka-iAction/docs-public` (FAKA iAction platform, Documentation com
 
 ## Status
 
-Documentation only. Nothing is implemented yet. See [ROADMAP.md](ROADMAP.md) for what is in progress.
+The platform is being built. The Symfony web app and API and the Flutter mobile app are built and tested locally; nothing is deployed or live yet. See [ROADMAP.md](ROADMAP.md) for what each milestone has and what it still needs.
 
 ## Contents
 

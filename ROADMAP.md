@@ -1,30 +1,30 @@
 # Roadmap
 
-**Nothing is live yet.** There is no running service, no app to download and no released code. This page lists the planned milestones for the first release (MVP1) and the status of each.
+**Nothing is live yet.** There is no running service and no app to download. Much of the first release (MVP1) is built and tested on developers' machines; none of it is deployed. This page lists the milestones and what each has and still needs.
 
-Last updated: 2026-10-12.
+Last updated: 2026-10-24.
 
 ## How to read this page
 
 - **Planned** means work has not started.
-- **In progress** means work has started and is not finished.
+- **In progress** means work has started and is not finished. Where the work is built and tested locally, the milestone stays *In progress* until its exit check has been run and recorded.
 - **Done** will be used only when a milestone's exit check has evidence behind it, not when its code exists.
 
 Milestones are numbered M0 to M8. They are listed in order, but some overlap, as noted. No dates are given.
 
 ## Status at a glance
 
-| Milestone | Name | Status |
-|---|---|---|
-| M0 | Working baseline | In progress |
-| M1 | Contracts | In progress |
-| M2 | Symfony foundation | In progress |
-| M3 | Profiles, QR codes and free Actions | Planned |
-| M4 | Payments and ledger in a provider sandbox | Planned |
-| M5 | Settlement, referrals and operations features | Planned |
-| M6 | Flutter mobile app | Planned |
-| M7 | Production operations | Planned |
-| M8 | Private beta and creator pilot | Planned |
+| Milestone | Name | Status | Where it stands |
+|---|---|---|---|
+| M0 | Working baseline | In progress | Repositories, branch policy, secret checks and the public documents are in place. |
+| M1 | Contracts | In progress | API contract `1.0.0-alpha.4`, event envelope, domain model and state machines published; not yet tagged; conformance fixtures still being written. |
+| M2 | Symfony foundation | In progress | Built and tested locally. Continuous integration is written but has not run yet. |
+| M3 | Profiles, QR codes and free Actions | In progress | Built and tested locally, including printable QR codes, search, reports and blocking a member. |
+| M4 | Payments and ledger in a provider sandbox | In progress | Built and tested locally against a simulated provider; not yet run in the provider's own sandbox. |
+| M5 | Settlement, referrals and operations features | In progress | Payout details, payouts, support tickets and the admin payments screens are built. Referrals, email notifications, privacy controls, the starter pack and disputes are not started. |
+| M6 | Flutter mobile app | In progress | The app's screens are built and tested, matching the web; the parity matrix is not complete. |
+| M7 | Production operations | In progress | The deployment pipeline is written; it has never run, and no server is set up. |
+| M8 | Private beta and creator pilot | Planned | |
 
 Terms such as Creator Action, ledger and cool-off are defined in the [glossary](GLOSSARY.md).
 
@@ -75,7 +75,7 @@ Build the base of the reference implementation.
 
 ## M3 — Profiles, QR codes and free Actions
 
-**Status: Planned**
+**Status: In progress**
 
 The first complete journey, without money.
 
@@ -92,7 +92,7 @@ The first complete journey, without money.
 
 ## M4 — Payments and ledger in a provider sandbox
 
-**Status: Planned**
+**Status: In progress**
 
 Add money, in a **sandbox**: a payment provider's test environment, where no real money moves.
 
@@ -112,7 +112,7 @@ Add money, in a **sandbox**: a payment provider's test environment, where no rea
 
 ## M5 — Settlement, referrals and operations features
 
-**Status: Planned**
+**Status: In progress**
 
 - Settlement Profiles (a creator's verified payout details) and creator onboarding with the provider.
 - The cool-off, settlement eligibility, payout by the provider, and dispute handling.
@@ -128,7 +128,7 @@ Add money, in a **sandbox**: a payment provider's test environment, where no rea
 
 ## M6 — Flutter mobile app
 
-**Status: Planned**
+**Status: In progress**
 
 The mobile app for Android and iOS. It must match the web experience: everything a guest, fan or creator can do on the web, they can do in the app, with the same rules and wording. The app adds camera QR scanning, push notifications and native sharing. Links into the app open the same destinations as on the web.
 
@@ -142,7 +142,7 @@ A parity matrix tracks this: one row per user-facing capability, with a column f
 
 ## M7 — Production operations
 
-**Status: Planned**
+**Status: In progress**
 
 Make the system safe to run for real users.
 
