@@ -2,7 +2,7 @@
 
 **Nothing is live yet.** There is no running service and no app to download. Much of the first release (MVP1) is built and tested on developers' machines; none of it is deployed. This page lists the milestones and what each has and still needs.
 
-Last updated: 2026-10-24.
+Last updated: 2026-12-04.
 
 ## How to read this page
 
@@ -19,9 +19,9 @@ Milestones are numbered M0 to M8. They are listed in order, but some overlap, as
 | M0 | Working baseline | In progress | Repositories, branch policy, secret checks and the public documents are in place. |
 | M1 | Contracts | In progress | API contract `1.0.0-alpha.4`, event envelope, domain model and state machines published; not yet tagged; conformance fixtures still being written. |
 | M2 | Symfony foundation | In progress | Built and tested locally. Continuous integration is written but has not run yet. |
-| M3 | Profiles, QR codes and free Actions | In progress | Built and tested locally, including printable QR codes, search, reports and blocking a member. |
+| M3 | Profiles, QR codes and free Actions | In progress | Built and tested locally, including printable QR codes, search, reports and blocking a member. The public website (about, audiences, developers, legal and cookie pages) and the installable web app are built; not deployed. |
 | M4 | Payments and ledger in a provider sandbox | In progress | Built and tested locally against a simulated provider; not yet run in the provider's own sandbox. |
-| M5 | Settlement, referrals and operations features | In progress | Payout details, payouts, support tickets and the admin payments screens are built. Referrals, email notifications, privacy controls, the starter pack and disputes are not started. |
+| M5 | Settlement, referrals and operations features | In progress | Payout details, payouts, support tickets and the admin payments screens are built. A referral page with each member's invite link exists, but the referral programme, email notifications, privacy controls, the starter pack and disputes are not started. |
 | M6 | Flutter mobile app | In progress | The app's screens are built and tested, matching the web; the parity matrix is not complete. |
 | M7 | Production operations | In progress | The deployment pipeline is written; it has never run, and no server is set up. |
 | M8 | Private beta and creator pilot | Planned | |
